@@ -26,7 +26,6 @@ set define off;
 @agentmail_schema.sql
 @agentmail_pkh.sql
 @agentmail_pkb.sql
-@agentmail_post.sql
 prompt Ignore an error if this file does not exist, it is optional.
 @secrets.sql
 
